@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+AutogluonModels/
+*.pkl
+*.joblib
+.DS_Store

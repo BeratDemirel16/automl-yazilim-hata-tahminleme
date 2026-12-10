@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC,Egitim_Suresi_sn
+Random Forest (Klasik ML),0.8223,0.4419,0.5846,0.5033,0.8268,0.17
+AutoGluon (AutoML),0.7417,0.3358,0.6923,0.4523,0.8153,10.73
+TPOT (AutoML),0.8697,0.625,0.3846,0.4762,0.8124,365.56
